@@ -1,0 +1,22 @@
+{
+  "admin": {
+    "password": "21232f297a57a5a743894a0e4a801fc3",
+    "role": "admin",
+    "name": "Administrator"
+  },
+  "demo": {
+    "password": "fe01ce2a7fbac8fafaed7c982a04e229",
+    "role": "user",
+    "name": "Demo User"
+  },
+  "prasad": {
+    "password": "577ebec04580577a7cd1141e7075a389",
+    "role": "user",
+    "name": "prasad"
+  },
+  "hello": {
+    "password": "56bf377cae026633fe10d7401f40dbb4",
+    "role": "user",
+    "name": "hello"
+  }
+}
